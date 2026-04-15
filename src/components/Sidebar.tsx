@@ -16,13 +16,15 @@ export default function Sidebar({
   subtitle = "Refined Tropical Dining",
 }: SidebarProps) {
   return (
-    <aside className="lg:w-64 w-full lg:sticky lg:top-0 lg:h-screen relative bg-white border-r overflow-y-auto">
-      <div className="p-6 text-center border-b">
+    <aside className="lg:w-64 w-full lg:sticky lg:top-0 lg:h-screen relative bg-white border-r border-gray-300 overflow-y-auto">
+      <div className="p-6 text-center">
         <h1 className="text-xl font-semibold tracking-wide font-serif">{title}</h1>
         <p className="text-sm text-gray-500">{subtitle}</p>
       </div>
 
-      <ul className="flex lg:flex-col overflow-x-auto lg:overflow-visible">
+      <hr className="text-gray-300 border-t-2 w-[90%] mx-auto pb-6" />
+
+      <ul className="flex lg:flex-col overflow-x-auto lg:overflow-visible pb-10">
         {categories.map((category) => (
           <li
             key={category.id}

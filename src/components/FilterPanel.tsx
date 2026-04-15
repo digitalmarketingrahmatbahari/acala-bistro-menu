@@ -14,14 +14,14 @@ export default function FilterPanel({ filters, onFiltersChange, onClose }: Filte
   const hasActiveFilters = filters.priceRange !== "all" || filters.dietary !== "all" || filters.showPopularOnly;
 
   return (
-    <div className="mb-6 p-4 bg-gray-50 rounded-lg border border-gray-300 relative transition-all duration-300 ease-out animate-fade-in">
+    <div className="mb-8 p-4 bg-gray-50 rounded-lg border border-gray-300 relative transition-all duration-300 ease-out animate-fade-in">
       {/* Optional close button */}
       {onClose && (
         <button
           type="button"
           title="close button"
           onClick={onClose}
-          className="absolute top-4 right-4 text-gray-400 hover:text-gray-600"
+          className="absolute top-4 right-4 text-gray-400 hover:text-gray-600 cursor-pointer"
         >
           <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -76,11 +76,11 @@ export default function FilterPanel({ filters, onFiltersChange, onClose }: Filte
       </div>
       {/* Reset Filters */}
       {hasActiveFilters && (
-        <div className="mt-4 pt-3 border-t">
+        <div className="mt-3 pt-3">
           <button
             type="button"
             onClick={() => onFiltersChange({ priceRange: "all", dietary: "all", showPopularOnly: false })}
-            className="text-sm text-red-600 hover:text-red-700"
+            className="text-sm text-red-600 hover:text-red-700 cursor-pointer"
           >
             Clear all filters
           </button>

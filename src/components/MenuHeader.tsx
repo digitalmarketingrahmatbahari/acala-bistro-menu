@@ -40,9 +40,6 @@ export default function MenuHeader({
               />
             </svg>
             Filters
-            {filterActive && (
-              <span className="ml-1 px-1.5 py-0.5 bg-white text-red-600 text-xs rounded-full font-bold">•</span>
-            )}
           </button>
         )}
 
